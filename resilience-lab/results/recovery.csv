@@ -1,0 +1,361 @@
+second,strategy,started,succeeded,calls
+0,no retries,81,81,81
+1,no retries,102,102,102
+2,no retries,61,61,61
+3,no retries,81,81,81
+4,no retries,67,67,67
+5,no retries,77,77,77
+6,no retries,72,72,72
+7,no retries,73,73,73
+8,no retries,83,83,83
+9,no retries,85,83,85
+10,no retries,93,0,93
+11,no retries,62,0,62
+12,no retries,93,0,93
+13,no retries,79,0,79
+14,no retries,85,0,85
+15,no retries,84,0,84
+16,no retries,73,0,73
+17,no retries,87,0,87
+18,no retries,75,0,75
+19,no retries,68,0,68
+20,no retries,83,0,83
+21,no retries,73,0,73
+22,no retries,93,0,93
+23,no retries,81,0,81
+24,no retries,79,0,79
+25,no retries,67,0,67
+26,no retries,96,0,96
+27,no retries,74,0,74
+28,no retries,84,0,84
+29,no retries,78,0,78
+30,no retries,75,0,75
+31,no retries,72,0,72
+32,no retries,83,0,83
+33,no retries,91,0,91
+34,no retries,85,0,85
+35,no retries,77,0,77
+36,no retries,99,0,99
+37,no retries,71,0,71
+38,no retries,64,0,64
+39,no retries,87,0,87
+40,no retries,81,9,81
+41,no retries,87,83,87
+42,no retries,79,79,79
+43,no retries,67,67,67
+44,no retries,80,80,80
+45,no retries,76,76,76
+46,no retries,78,78,78
+47,no retries,91,91,91
+48,no retries,76,76,76
+49,no retries,67,67,67
+50,no retries,80,80,80
+51,no retries,84,84,84
+52,no retries,97,97,97
+53,no retries,98,98,98
+54,no retries,84,84,84
+55,no retries,78,78,78
+56,no retries,78,78,78
+57,no retries,82,82,82
+58,no retries,69,69,69
+59,no retries,85,85,85
+60,no retries,82,82,82
+61,no retries,85,85,85
+62,no retries,74,74,74
+63,no retries,82,82,82
+64,no retries,88,88,88
+65,no retries,78,78,78
+66,no retries,71,71,71
+67,no retries,78,78,78
+68,no retries,80,80,80
+69,no retries,74,74,74
+70,no retries,80,80,80
+71,no retries,74,74,74
+72,no retries,78,78,78
+73,no retries,87,87,87
+74,no retries,81,81,81
+75,no retries,74,74,74
+76,no retries,85,85,85
+77,no retries,89,89,89
+78,no retries,70,70,70
+79,no retries,90,90,90
+80,no retries,86,86,86
+81,no retries,86,86,86
+82,no retries,77,77,77
+83,no retries,80,80,80
+84,no retries,86,86,86
+85,no retries,89,89,89
+86,no retries,73,73,73
+87,no retries,68,68,68
+88,no retries,81,81,81
+89,no retries,93,93,93
+0,immediate retries,81,81,81
+1,immediate retries,102,102,102
+2,immediate retries,61,61,61
+3,immediate retries,81,81,81
+4,immediate retries,67,67,67
+5,immediate retries,77,77,77
+6,immediate retries,72,72,72
+7,immediate retries,73,73,73
+8,immediate retries,83,83,83
+9,immediate retries,85,83,85
+10,immediate retries,93,0,95
+11,immediate retries,62,0,156
+12,immediate retries,93,0,627
+13,immediate retries,79,0,436
+14,immediate retries,85,0,340
+15,immediate retries,84,0,336
+16,immediate retries,73,0,292
+17,immediate retries,87,0,348
+18,immediate retries,75,0,300
+19,immediate retries,68,0,272
+20,immediate retries,83,0,332
+21,immediate retries,73,0,292
+22,immediate retries,93,0,372
+23,immediate retries,81,0,324
+24,immediate retries,79,0,316
+25,immediate retries,67,0,268
+26,immediate retries,96,0,381
+27,immediate retries,74,0,299
+28,immediate retries,84,0,336
+29,immediate retries,78,0,311
+30,immediate retries,75,0,94
+31,immediate retries,72,0,191
+32,immediate retries,83,0,431
+33,immediate retries,91,0,411
+34,immediate retries,85,0,317
+35,immediate retries,77,0,312
+36,immediate retries,99,0,398
+37,immediate retries,71,0,309
+38,immediate retries,64,0,236
+39,immediate retries,87,0,332
+40,immediate retries,81,0,325
+41,immediate retries,87,0,361
+42,immediate retries,79,0,332
+43,immediate retries,67,0,252
+44,immediate retries,80,0,324
+45,immediate retries,76,0,287
+46,immediate retries,78,0,324
+47,immediate retries,91,0,358
+48,immediate retries,76,0,316
+49,immediate retries,67,0,272
+50,immediate retries,80,0,328
+51,immediate retries,84,0,315
+52,immediate retries,97,0,383
+53,immediate retries,98,0,391
+54,immediate retries,84,0,344
+55,immediate retries,78,0,327
+56,immediate retries,78,0,325
+57,immediate retries,82,0,304
+58,immediate retries,69,0,279
+59,immediate retries,85,0,348
+60,immediate retries,82,0,307
+61,immediate retries,85,0,335
+62,immediate retries,74,0,309
+63,immediate retries,82,0,336
+64,immediate retries,88,0,343
+65,immediate retries,78,0,311
+66,immediate retries,71,0,281
+67,immediate retries,78,0,337
+68,immediate retries,80,0,291
+69,immediate retries,74,0,293
+70,immediate retries,80,0,332
+71,immediate retries,74,0,316
+72,immediate retries,78,0,292
+73,immediate retries,87,0,352
+74,immediate retries,81,0,329
+75,immediate retries,74,0,290
+76,immediate retries,85,0,350
+77,immediate retries,89,0,333
+78,immediate retries,70,0,288
+79,immediate retries,90,0,357
+80,immediate retries,86,0,355
+81,immediate retries,86,0,338
+82,immediate retries,77,0,332
+83,immediate retries,80,0,294
+84,immediate retries,86,0,354
+85,immediate retries,89,0,347
+86,immediate retries,73,0,294
+87,immediate retries,68,0,263
+88,immediate retries,81,0,328
+89,immediate retries,93,0,367
+0,backoff + jitter,81,81,81
+1,backoff + jitter,102,102,102
+2,backoff + jitter,61,61,61
+3,backoff + jitter,81,81,81
+4,backoff + jitter,67,67,67
+5,backoff + jitter,77,77,77
+6,backoff + jitter,72,72,72
+7,backoff + jitter,73,73,73
+8,backoff + jitter,83,83,83
+9,backoff + jitter,85,83,85
+10,backoff + jitter,93,0,93
+11,backoff + jitter,62,0,143
+12,backoff + jitter,93,0,381
+13,backoff + jitter,79,0,592
+14,backoff + jitter,85,0,350
+15,backoff + jitter,84,0,341
+16,backoff + jitter,73,0,298
+17,backoff + jitter,87,0,341
+18,backoff + jitter,75,0,303
+19,backoff + jitter,68,0,279
+20,backoff + jitter,83,0,322
+21,backoff + jitter,73,0,297
+22,backoff + jitter,93,0,352
+23,backoff + jitter,81,0,356
+24,backoff + jitter,79,0,305
+25,backoff + jitter,67,0,280
+26,backoff + jitter,96,0,350
+27,backoff + jitter,74,0,316
+28,backoff + jitter,84,0,347
+29,backoff + jitter,78,0,302
+30,backoff + jitter,75,0,199
+31,backoff + jitter,72,0,176
+32,backoff + jitter,83,0,364
+33,backoff + jitter,91,0,391
+34,backoff + jitter,85,0,332
+35,backoff + jitter,77,0,316
+36,backoff + jitter,99,0,378
+37,backoff + jitter,71,0,306
+38,backoff + jitter,64,0,265
+39,backoff + jitter,87,0,320
+40,backoff + jitter,81,0,334
+41,backoff + jitter,87,0,349
+42,backoff + jitter,79,0,341
+43,backoff + jitter,67,0,259
+44,backoff + jitter,80,0,308
+45,backoff + jitter,76,0,300
+46,backoff + jitter,78,0,314
+47,backoff + jitter,91,0,353
+48,backoff + jitter,76,0,320
+49,backoff + jitter,67,0,290
+50,backoff + jitter,80,0,287
+51,backoff + jitter,84,0,334
+52,backoff + jitter,97,0,397
+53,backoff + jitter,98,0,379
+54,backoff + jitter,84,0,342
+55,backoff + jitter,78,0,351
+56,backoff + jitter,78,0,291
+57,backoff + jitter,82,0,307
+58,backoff + jitter,69,0,304
+59,backoff + jitter,85,0,310
+60,backoff + jitter,82,0,329
+61,backoff + jitter,85,0,342
+62,backoff + jitter,74,0,303
+63,backoff + jitter,82,0,338
+64,backoff + jitter,88,0,344
+65,backoff + jitter,78,0,319
+66,backoff + jitter,71,0,290
+67,backoff + jitter,78,0,309
+68,backoff + jitter,80,0,306
+69,backoff + jitter,74,0,298
+70,backoff + jitter,80,0,319
+71,backoff + jitter,74,0,313
+72,backoff + jitter,78,0,304
+73,backoff + jitter,87,0,315
+74,backoff + jitter,81,0,354
+75,backoff + jitter,74,0,299
+76,backoff + jitter,85,0,326
+77,backoff + jitter,89,0,345
+78,backoff + jitter,70,0,325
+79,backoff + jitter,90,0,318
+80,backoff + jitter,86,0,343
+81,backoff + jitter,86,0,342
+82,backoff + jitter,77,0,340
+83,backoff + jitter,80,0,315
+84,backoff + jitter,86,0,341
+85,backoff + jitter,89,0,342
+86,backoff + jitter,73,0,300
+87,backoff + jitter,68,0,290
+88,backoff + jitter,81,0,307
+89,backoff + jitter,93,0,349
+0,backoff + jitter + budget,81,81,81
+1,backoff + jitter + budget,102,102,102
+2,backoff + jitter + budget,61,61,61
+3,backoff + jitter + budget,81,81,81
+4,backoff + jitter + budget,67,67,67
+5,backoff + jitter + budget,77,77,77
+6,backoff + jitter + budget,72,72,72
+7,backoff + jitter + budget,73,73,73
+8,backoff + jitter + budget,83,83,83
+9,backoff + jitter + budget,85,83,85
+10,backoff + jitter + budget,93,0,93
+11,backoff + jitter + budget,62,0,112
+12,backoff + jitter + budget,93,0,93
+13,backoff + jitter + budget,79,0,79
+14,backoff + jitter + budget,85,0,85
+15,backoff + jitter + budget,84,0,84
+16,backoff + jitter + budget,73,0,73
+17,backoff + jitter + budget,87,0,87
+18,backoff + jitter + budget,75,0,75
+19,backoff + jitter + budget,68,0,68
+20,backoff + jitter + budget,83,0,83
+21,backoff + jitter + budget,73,0,73
+22,backoff + jitter + budget,93,0,93
+23,backoff + jitter + budget,81,0,81
+24,backoff + jitter + budget,79,0,79
+25,backoff + jitter + budget,67,0,67
+26,backoff + jitter + budget,96,0,96
+27,backoff + jitter + budget,74,0,74
+28,backoff + jitter + budget,84,0,84
+29,backoff + jitter + budget,78,0,78
+30,backoff + jitter + budget,75,0,75
+31,backoff + jitter + budget,72,0,72
+32,backoff + jitter + budget,83,0,83
+33,backoff + jitter + budget,91,0,91
+34,backoff + jitter + budget,85,0,85
+35,backoff + jitter + budget,77,0,77
+36,backoff + jitter + budget,99,0,99
+37,backoff + jitter + budget,71,0,71
+38,backoff + jitter + budget,64,0,64
+39,backoff + jitter + budget,87,0,87
+40,backoff + jitter + budget,81,9,81
+41,backoff + jitter + budget,87,85,87
+42,backoff + jitter + budget,79,79,81
+43,backoff + jitter + budget,67,67,67
+44,backoff + jitter + budget,80,80,80
+45,backoff + jitter + budget,76,76,76
+46,backoff + jitter + budget,78,78,78
+47,backoff + jitter + budget,91,91,91
+48,backoff + jitter + budget,76,76,76
+49,backoff + jitter + budget,67,67,67
+50,backoff + jitter + budget,80,80,80
+51,backoff + jitter + budget,84,84,84
+52,backoff + jitter + budget,97,97,97
+53,backoff + jitter + budget,98,98,98
+54,backoff + jitter + budget,84,84,84
+55,backoff + jitter + budget,78,78,78
+56,backoff + jitter + budget,78,78,78
+57,backoff + jitter + budget,82,82,82
+58,backoff + jitter + budget,69,69,69
+59,backoff + jitter + budget,85,85,85
+60,backoff + jitter + budget,82,82,82
+61,backoff + jitter + budget,85,85,85
+62,backoff + jitter + budget,74,74,74
+63,backoff + jitter + budget,82,82,82
+64,backoff + jitter + budget,88,88,88
+65,backoff + jitter + budget,78,78,78
+66,backoff + jitter + budget,71,71,71
+67,backoff + jitter + budget,78,78,78
+68,backoff + jitter + budget,80,80,80
+69,backoff + jitter + budget,74,74,74
+70,backoff + jitter + budget,80,80,80
+71,backoff + jitter + budget,74,74,74
+72,backoff + jitter + budget,78,78,78
+73,backoff + jitter + budget,87,87,87
+74,backoff + jitter + budget,81,81,81
+75,backoff + jitter + budget,74,74,74
+76,backoff + jitter + budget,85,85,85
+77,backoff + jitter + budget,89,89,89
+78,backoff + jitter + budget,70,70,70
+79,backoff + jitter + budget,90,90,90
+80,backoff + jitter + budget,86,86,86
+81,backoff + jitter + budget,86,86,86
+82,backoff + jitter + budget,77,77,77
+83,backoff + jitter + budget,80,80,80
+84,backoff + jitter + budget,86,86,86
+85,backoff + jitter + budget,89,89,89
+86,backoff + jitter + budget,73,73,73
+87,backoff + jitter + budget,68,68,68
+88,backoff + jitter + budget,81,81,81
+89,backoff + jitter + budget,93,93,93
