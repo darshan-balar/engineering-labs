@@ -1,0 +1,5 @@
+_private/
+**/_private/
+.venv/
+__pycache__/
+.DS_Store
