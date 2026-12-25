@@ -1,0 +1,639 @@
+scenario,setup,second,hot_db_queries
+viral,none,0,0
+viral,none,1,1
+viral,none,2,1
+viral,none,3,1
+viral,none,4,0
+viral,none,5,0
+viral,none,6,1
+viral,none,7,0
+viral,none,8,0
+viral,none,9,0
+viral,none,10,2103
+viral,none,11,2028
+viral,none,12,1974
+viral,none,13,1987
+viral,none,14,2055
+viral,none,15,2026
+viral,none,16,1914
+viral,none,17,1975
+viral,none,18,2088
+viral,none,19,1972
+viral,none,20,2036
+viral,none,21,2034
+viral,none,22,2039
+viral,none,23,2030
+viral,none,24,1998
+viral,none,25,1962
+viral,none,26,2125
+viral,none,27,1987
+viral,none,28,2018
+viral,none,29,1917
+viral,none,30,0
+viral,none,31,1
+viral,none,32,0
+viral,none,33,1
+viral,none,34,0
+viral,none,35,0
+viral,none,36,1
+viral,none,37,0
+viral,none,38,1
+viral,none,39,1
+viral,coalescing,0,0
+viral,coalescing,1,1
+viral,coalescing,2,1
+viral,coalescing,3,1
+viral,coalescing,4,0
+viral,coalescing,5,0
+viral,coalescing,6,1
+viral,coalescing,7,0
+viral,coalescing,8,0
+viral,coalescing,9,0
+viral,coalescing,10,390
+viral,coalescing,11,392
+viral,coalescing,12,392
+viral,coalescing,13,391
+viral,coalescing,14,385
+viral,coalescing,15,382
+viral,coalescing,16,387
+viral,coalescing,17,388
+viral,coalescing,18,386
+viral,coalescing,19,391
+viral,coalescing,20,393
+viral,coalescing,21,391
+viral,coalescing,22,388
+viral,coalescing,23,391
+viral,coalescing,24,389
+viral,coalescing,25,383
+viral,coalescing,26,390
+viral,coalescing,27,387
+viral,coalescing,28,389
+viral,coalescing,29,395
+viral,coalescing,30,0
+viral,coalescing,31,1
+viral,coalescing,32,0
+viral,coalescing,33,1
+viral,coalescing,34,0
+viral,coalescing,35,0
+viral,coalescing,36,1
+viral,coalescing,37,0
+viral,coalescing,38,1
+viral,coalescing,39,1
+viral,coalescing + routing,0,0
+viral,coalescing + routing,1,1
+viral,coalescing + routing,2,0
+viral,coalescing + routing,3,2
+viral,coalescing + routing,4,1
+viral,coalescing + routing,5,1
+viral,coalescing + routing,6,1
+viral,coalescing + routing,7,0
+viral,coalescing + routing,8,0
+viral,coalescing + routing,9,0
+viral,coalescing + routing,10,94
+viral,coalescing + routing,11,96
+viral,coalescing + routing,12,96
+viral,coalescing + routing,13,95
+viral,coalescing + routing,14,95
+viral,coalescing + routing,15,95
+viral,coalescing + routing,16,94
+viral,coalescing + routing,17,95
+viral,coalescing + routing,18,96
+viral,coalescing + routing,19,94
+viral,coalescing + routing,20,95
+viral,coalescing + routing,21,95
+viral,coalescing + routing,22,95
+viral,coalescing + routing,23,95
+viral,coalescing + routing,24,96
+viral,coalescing + routing,25,95
+viral,coalescing + routing,26,95
+viral,coalescing + routing,27,95
+viral,coalescing + routing,28,95
+viral,coalescing + routing,29,95
+viral,coalescing + routing,30,2
+viral,coalescing + routing,31,0
+viral,coalescing + routing,32,0
+viral,coalescing + routing,33,0
+viral,coalescing + routing,34,0
+viral,coalescing + routing,35,1
+viral,coalescing + routing,36,0
+viral,coalescing + routing,37,2
+viral,coalescing + routing,38,0
+viral,coalescing + routing,39,1
+viral,+ detached read,0,0
+viral,+ detached read,1,1
+viral,+ detached read,2,0
+viral,+ detached read,3,2
+viral,+ detached read,4,1
+viral,+ detached read,5,1
+viral,+ detached read,6,1
+viral,+ detached read,7,0
+viral,+ detached read,8,0
+viral,+ detached read,9,0
+viral,+ detached read,10,95
+viral,+ detached read,11,95
+viral,+ detached read,12,94
+viral,+ detached read,13,95
+viral,+ detached read,14,95
+viral,+ detached read,15,94
+viral,+ detached read,16,94
+viral,+ detached read,17,94
+viral,+ detached read,18,96
+viral,+ detached read,19,94
+viral,+ detached read,20,94
+viral,+ detached read,21,95
+viral,+ detached read,22,95
+viral,+ detached read,23,95
+viral,+ detached read,24,95
+viral,+ detached read,25,95
+viral,+ detached read,26,96
+viral,+ detached read,27,95
+viral,+ detached read,28,94
+viral,+ detached read,29,95
+viral,+ detached read,30,2
+viral,+ detached read,31,0
+viral,+ detached read,32,0
+viral,+ detached read,33,0
+viral,+ detached read,34,0
+viral,+ detached read,35,1
+viral,+ detached read,36,0
+viral,+ detached read,37,2
+viral,+ detached read,38,0
+viral,+ detached read,39,1
+slow-db,none,0,0
+slow-db,none,1,1
+slow-db,none,2,1
+slow-db,none,3,1
+slow-db,none,4,0
+slow-db,none,5,0
+slow-db,none,6,1
+slow-db,none,7,0
+slow-db,none,8,0
+slow-db,none,9,0
+slow-db,none,10,2103
+slow-db,none,11,2029
+slow-db,none,12,1973
+slow-db,none,13,1987
+slow-db,none,14,2055
+slow-db,none,15,2026
+slow-db,none,16,1914
+slow-db,none,17,1975
+slow-db,none,18,2088
+slow-db,none,19,1972
+slow-db,none,20,2036
+slow-db,none,21,2034
+slow-db,none,22,2039
+slow-db,none,23,2028
+slow-db,none,24,2000
+slow-db,none,25,1962
+slow-db,none,26,2125
+slow-db,none,27,1987
+slow-db,none,28,2018
+slow-db,none,29,1917
+slow-db,none,30,0
+slow-db,none,31,1
+slow-db,none,32,0
+slow-db,none,33,1
+slow-db,none,34,0
+slow-db,none,35,0
+slow-db,none,36,1
+slow-db,none,37,0
+slow-db,none,38,1
+slow-db,none,39,1
+slow-db,coalescing,0,0
+slow-db,coalescing,1,1
+slow-db,coalescing,2,1
+slow-db,coalescing,3,1
+slow-db,coalescing,4,0
+slow-db,coalescing,5,0
+slow-db,coalescing,6,1
+slow-db,coalescing,7,0
+slow-db,coalescing,8,0
+slow-db,coalescing,9,0
+slow-db,coalescing,10,73
+slow-db,coalescing,11,75
+slow-db,coalescing,12,76
+slow-db,coalescing,13,75
+slow-db,coalescing,14,68
+slow-db,coalescing,15,61
+slow-db,coalescing,16,70
+slow-db,coalescing,17,70
+slow-db,coalescing,18,70
+slow-db,coalescing,19,71
+slow-db,coalescing,20,75
+slow-db,coalescing,21,74
+slow-db,coalescing,22,70
+slow-db,coalescing,23,74
+slow-db,coalescing,24,71
+slow-db,coalescing,25,69
+slow-db,coalescing,26,68
+slow-db,coalescing,27,71
+slow-db,coalescing,28,71
+slow-db,coalescing,29,76
+slow-db,coalescing,30,0
+slow-db,coalescing,31,1
+slow-db,coalescing,32,0
+slow-db,coalescing,33,1
+slow-db,coalescing,34,0
+slow-db,coalescing,35,0
+slow-db,coalescing,36,1
+slow-db,coalescing,37,0
+slow-db,coalescing,38,1
+slow-db,coalescing,39,1
+slow-db,coalescing + routing,0,0
+slow-db,coalescing + routing,1,1
+slow-db,coalescing + routing,2,0
+slow-db,coalescing + routing,3,2
+slow-db,coalescing + routing,4,1
+slow-db,coalescing + routing,5,1
+slow-db,coalescing + routing,6,1
+slow-db,coalescing + routing,7,0
+slow-db,coalescing + routing,8,0
+slow-db,coalescing + routing,9,0
+slow-db,coalescing + routing,10,20
+slow-db,coalescing + routing,11,20
+slow-db,coalescing + routing,12,20
+slow-db,coalescing + routing,13,19
+slow-db,coalescing + routing,14,20
+slow-db,coalescing + routing,15,20
+slow-db,coalescing + routing,16,20
+slow-db,coalescing + routing,17,19
+slow-db,coalescing + routing,18,20
+slow-db,coalescing + routing,19,20
+slow-db,coalescing + routing,20,20
+slow-db,coalescing + routing,21,19
+slow-db,coalescing + routing,22,20
+slow-db,coalescing + routing,23,20
+slow-db,coalescing + routing,24,20
+slow-db,coalescing + routing,25,19
+slow-db,coalescing + routing,26,20
+slow-db,coalescing + routing,27,20
+slow-db,coalescing + routing,28,20
+slow-db,coalescing + routing,29,19
+slow-db,coalescing + routing,30,2
+slow-db,coalescing + routing,31,0
+slow-db,coalescing + routing,32,0
+slow-db,coalescing + routing,33,0
+slow-db,coalescing + routing,34,0
+slow-db,coalescing + routing,35,1
+slow-db,coalescing + routing,36,0
+slow-db,coalescing + routing,37,2
+slow-db,coalescing + routing,38,0
+slow-db,coalescing + routing,39,1
+slow-db,+ detached read,0,0
+slow-db,+ detached read,1,1
+slow-db,+ detached read,2,0
+slow-db,+ detached read,3,2
+slow-db,+ detached read,4,1
+slow-db,+ detached read,5,1
+slow-db,+ detached read,6,1
+slow-db,+ detached read,7,0
+slow-db,+ detached read,8,0
+slow-db,+ detached read,9,0
+slow-db,+ detached read,10,20
+slow-db,+ detached read,11,20
+slow-db,+ detached read,12,20
+slow-db,+ detached read,13,19
+slow-db,+ detached read,14,20
+slow-db,+ detached read,15,20
+slow-db,+ detached read,16,20
+slow-db,+ detached read,17,19
+slow-db,+ detached read,18,20
+slow-db,+ detached read,19,20
+slow-db,+ detached read,20,20
+slow-db,+ detached read,21,19
+slow-db,+ detached read,22,20
+slow-db,+ detached read,23,20
+slow-db,+ detached read,24,20
+slow-db,+ detached read,25,19
+slow-db,+ detached read,26,20
+slow-db,+ detached read,27,20
+slow-db,+ detached read,28,20
+slow-db,+ detached read,29,19
+slow-db,+ detached read,30,3
+slow-db,+ detached read,31,0
+slow-db,+ detached read,32,0
+slow-db,+ detached read,33,0
+slow-db,+ detached read,34,0
+slow-db,+ detached read,35,1
+slow-db,+ detached read,36,0
+slow-db,+ detached read,37,2
+slow-db,+ detached read,38,0
+slow-db,+ detached read,39,1
+routing-breaks,none,0,0
+routing-breaks,none,1,1
+routing-breaks,none,2,1
+routing-breaks,none,3,1
+routing-breaks,none,4,0
+routing-breaks,none,5,0
+routing-breaks,none,6,1
+routing-breaks,none,7,0
+routing-breaks,none,8,0
+routing-breaks,none,9,0
+routing-breaks,none,10,2103
+routing-breaks,none,11,2029
+routing-breaks,none,12,1973
+routing-breaks,none,13,1987
+routing-breaks,none,14,2055
+routing-breaks,none,15,2026
+routing-breaks,none,16,1914
+routing-breaks,none,17,1975
+routing-breaks,none,18,2088
+routing-breaks,none,19,1972
+routing-breaks,none,20,2036
+routing-breaks,none,21,2034
+routing-breaks,none,22,2039
+routing-breaks,none,23,2029
+routing-breaks,none,24,1999
+routing-breaks,none,25,1962
+routing-breaks,none,26,2125
+routing-breaks,none,27,1987
+routing-breaks,none,28,2018
+routing-breaks,none,29,1917
+routing-breaks,none,30,0
+routing-breaks,none,31,1
+routing-breaks,none,32,0
+routing-breaks,none,33,1
+routing-breaks,none,34,0
+routing-breaks,none,35,0
+routing-breaks,none,36,1
+routing-breaks,none,37,0
+routing-breaks,none,38,1
+routing-breaks,none,39,1
+routing-breaks,coalescing,0,0
+routing-breaks,coalescing,1,1
+routing-breaks,coalescing,2,1
+routing-breaks,coalescing,3,1
+routing-breaks,coalescing,4,0
+routing-breaks,coalescing,5,0
+routing-breaks,coalescing,6,1
+routing-breaks,coalescing,7,0
+routing-breaks,coalescing,8,0
+routing-breaks,coalescing,9,0
+routing-breaks,coalescing,10,390
+routing-breaks,coalescing,11,392
+routing-breaks,coalescing,12,393
+routing-breaks,coalescing,13,393
+routing-breaks,coalescing,14,382
+routing-breaks,coalescing,15,383
+routing-breaks,coalescing,16,387
+routing-breaks,coalescing,17,387
+routing-breaks,coalescing,18,387
+routing-breaks,coalescing,19,389
+routing-breaks,coalescing,20,395
+routing-breaks,coalescing,21,389
+routing-breaks,coalescing,22,391
+routing-breaks,coalescing,23,390
+routing-breaks,coalescing,24,387
+routing-breaks,coalescing,25,387
+routing-breaks,coalescing,26,386
+routing-breaks,coalescing,27,389
+routing-breaks,coalescing,28,390
+routing-breaks,coalescing,29,393
+routing-breaks,coalescing,30,0
+routing-breaks,coalescing,31,1
+routing-breaks,coalescing,32,0
+routing-breaks,coalescing,33,1
+routing-breaks,coalescing,34,0
+routing-breaks,coalescing,35,0
+routing-breaks,coalescing,36,1
+routing-breaks,coalescing,37,0
+routing-breaks,coalescing,38,1
+routing-breaks,coalescing,39,1
+routing-breaks,coalescing + routing,0,0
+routing-breaks,coalescing + routing,1,1
+routing-breaks,coalescing + routing,2,0
+routing-breaks,coalescing + routing,3,2
+routing-breaks,coalescing + routing,4,1
+routing-breaks,coalescing + routing,5,1
+routing-breaks,coalescing + routing,6,1
+routing-breaks,coalescing + routing,7,0
+routing-breaks,coalescing + routing,8,0
+routing-breaks,coalescing + routing,9,0
+routing-breaks,coalescing + routing,10,95
+routing-breaks,coalescing + routing,11,96
+routing-breaks,coalescing + routing,12,95
+routing-breaks,coalescing + routing,13,95
+routing-breaks,coalescing + routing,14,95
+routing-breaks,coalescing + routing,15,394
+routing-breaks,coalescing + routing,16,391
+routing-breaks,coalescing + routing,17,390
+routing-breaks,coalescing + routing,18,388
+routing-breaks,coalescing + routing,19,385
+routing-breaks,coalescing + routing,20,388
+routing-breaks,coalescing + routing,21,391
+routing-breaks,coalescing + routing,22,391
+routing-breaks,coalescing + routing,23,385
+routing-breaks,coalescing + routing,24,389
+routing-breaks,coalescing + routing,25,95
+routing-breaks,coalescing + routing,26,95
+routing-breaks,coalescing + routing,27,94
+routing-breaks,coalescing + routing,28,94
+routing-breaks,coalescing + routing,29,95
+routing-breaks,coalescing + routing,30,0
+routing-breaks,coalescing + routing,31,0
+routing-breaks,coalescing + routing,32,0
+routing-breaks,coalescing + routing,33,1
+routing-breaks,coalescing + routing,34,1
+routing-breaks,coalescing + routing,35,0
+routing-breaks,coalescing + routing,36,1
+routing-breaks,coalescing + routing,37,0
+routing-breaks,coalescing + routing,38,1
+routing-breaks,+ detached read,0,0
+routing-breaks,+ detached read,1,1
+routing-breaks,+ detached read,2,0
+routing-breaks,+ detached read,3,2
+routing-breaks,+ detached read,4,1
+routing-breaks,+ detached read,5,1
+routing-breaks,+ detached read,6,1
+routing-breaks,+ detached read,7,0
+routing-breaks,+ detached read,8,0
+routing-breaks,+ detached read,9,0
+routing-breaks,+ detached read,10,95
+routing-breaks,+ detached read,11,95
+routing-breaks,+ detached read,12,95
+routing-breaks,+ detached read,13,95
+routing-breaks,+ detached read,14,95
+routing-breaks,+ detached read,15,393
+routing-breaks,+ detached read,16,392
+routing-breaks,+ detached read,17,390
+routing-breaks,+ detached read,18,387
+routing-breaks,+ detached read,19,385
+routing-breaks,+ detached read,20,389
+routing-breaks,+ detached read,21,391
+routing-breaks,+ detached read,22,390
+routing-breaks,+ detached read,23,386
+routing-breaks,+ detached read,24,391
+routing-breaks,+ detached read,25,95
+routing-breaks,+ detached read,26,94
+routing-breaks,+ detached read,27,95
+routing-breaks,+ detached read,28,95
+routing-breaks,+ detached read,29,95
+routing-breaks,+ detached read,30,0
+routing-breaks,+ detached read,31,0
+routing-breaks,+ detached read,32,0
+routing-breaks,+ detached read,33,1
+routing-breaks,+ detached read,34,1
+routing-breaks,+ detached read,35,0
+routing-breaks,+ detached read,36,1
+routing-breaks,+ detached read,37,0
+routing-breaks,+ detached read,38,1
+impatient,none,0,0
+impatient,none,1,1
+impatient,none,2,1
+impatient,none,3,1
+impatient,none,4,0
+impatient,none,5,0
+impatient,none,6,1
+impatient,none,7,0
+impatient,none,8,0
+impatient,none,9,0
+impatient,none,10,2103
+impatient,none,11,2029
+impatient,none,12,1973
+impatient,none,13,1987
+impatient,none,14,2055
+impatient,none,15,2026
+impatient,none,16,1914
+impatient,none,17,1975
+impatient,none,18,2088
+impatient,none,19,1972
+impatient,none,20,2036
+impatient,none,21,2034
+impatient,none,22,2039
+impatient,none,23,2027
+impatient,none,24,2001
+impatient,none,25,1962
+impatient,none,26,2125
+impatient,none,27,1987
+impatient,none,28,2018
+impatient,none,29,1917
+impatient,none,30,0
+impatient,none,31,1
+impatient,none,32,0
+impatient,none,33,1
+impatient,none,34,0
+impatient,none,35,0
+impatient,none,36,1
+impatient,none,37,0
+impatient,none,38,1
+impatient,none,39,1
+impatient,coalescing,0,0
+impatient,coalescing,1,1
+impatient,coalescing,2,1
+impatient,coalescing,3,1
+impatient,coalescing,4,0
+impatient,coalescing,5,0
+impatient,coalescing,6,1
+impatient,coalescing,7,0
+impatient,coalescing,8,0
+impatient,coalescing,9,0
+impatient,coalescing,10,29
+impatient,coalescing,11,22
+impatient,coalescing,12,26
+impatient,coalescing,13,27
+impatient,coalescing,14,26
+impatient,coalescing,15,13
+impatient,coalescing,16,13
+impatient,coalescing,17,24
+impatient,coalescing,18,17
+impatient,coalescing,19,28
+impatient,coalescing,20,24
+impatient,coalescing,21,26
+impatient,coalescing,22,23
+impatient,coalescing,23,27
+impatient,coalescing,24,29
+impatient,coalescing,25,22
+impatient,coalescing,26,20
+impatient,coalescing,27,17
+impatient,coalescing,28,27
+impatient,coalescing,29,24
+impatient,coalescing,30,0
+impatient,coalescing,31,1
+impatient,coalescing,32,0
+impatient,coalescing,33,1
+impatient,coalescing,34,0
+impatient,coalescing,35,0
+impatient,coalescing,36,1
+impatient,coalescing,37,0
+impatient,coalescing,38,1
+impatient,coalescing,39,1
+impatient,coalescing + routing,0,0
+impatient,coalescing + routing,1,1
+impatient,coalescing + routing,2,0
+impatient,coalescing + routing,3,2
+impatient,coalescing + routing,4,1
+impatient,coalescing + routing,5,0
+impatient,coalescing + routing,6,1
+impatient,coalescing + routing,7,0
+impatient,coalescing + routing,8,0
+impatient,coalescing + routing,9,0
+impatient,coalescing + routing,10,8
+impatient,coalescing + routing,11,6
+impatient,coalescing + routing,12,7
+impatient,coalescing + routing,13,7
+impatient,coalescing + routing,14,8
+impatient,coalescing + routing,15,7
+impatient,coalescing + routing,16,6
+impatient,coalescing + routing,17,8
+impatient,coalescing + routing,18,7
+impatient,coalescing + routing,19,7
+impatient,coalescing + routing,20,7
+impatient,coalescing + routing,21,7
+impatient,coalescing + routing,22,7
+impatient,coalescing + routing,23,7
+impatient,coalescing + routing,24,7
+impatient,coalescing + routing,25,7
+impatient,coalescing + routing,26,7
+impatient,coalescing + routing,27,6
+impatient,coalescing + routing,28,8
+impatient,coalescing + routing,29,7
+impatient,coalescing + routing,30,2
+impatient,coalescing + routing,31,0
+impatient,coalescing + routing,32,0
+impatient,coalescing + routing,33,0
+impatient,coalescing + routing,34,0
+impatient,coalescing + routing,35,1
+impatient,coalescing + routing,36,0
+impatient,coalescing + routing,37,2
+impatient,coalescing + routing,38,0
+impatient,coalescing + routing,39,1
+impatient,+ detached read,0,0
+impatient,+ detached read,1,1
+impatient,+ detached read,2,0
+impatient,+ detached read,3,2
+impatient,+ detached read,4,1
+impatient,+ detached read,5,0
+impatient,+ detached read,6,1
+impatient,+ detached read,7,0
+impatient,+ detached read,8,0
+impatient,+ detached read,9,0
+impatient,+ detached read,10,7
+impatient,+ detached read,11,7
+impatient,+ detached read,12,6
+impatient,+ detached read,13,7
+impatient,+ detached read,14,6
+impatient,+ detached read,15,7
+impatient,+ detached read,16,7
+impatient,+ detached read,17,6
+impatient,+ detached read,18,7
+impatient,+ detached read,19,7
+impatient,+ detached read,20,6
+impatient,+ detached read,21,7
+impatient,+ detached read,22,7
+impatient,+ detached read,23,6
+impatient,+ detached read,24,7
+impatient,+ detached read,25,6
+impatient,+ detached read,26,7
+impatient,+ detached read,27,6
+impatient,+ detached read,28,7
+impatient,+ detached read,29,6
+impatient,+ detached read,30,2
+impatient,+ detached read,31,0
+impatient,+ detached read,32,0
+impatient,+ detached read,33,0
+impatient,+ detached read,34,0
+impatient,+ detached read,35,1
+impatient,+ detached read,36,0
+impatient,+ detached read,37,2
+impatient,+ detached read,38,0
+impatient,+ detached read,39,1
